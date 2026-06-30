@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  devops-cie2-q2:
+    image: haravinashivaprasad1/devops-cie2-q2:latest
+    ports:
+      - "8082:8080"
+    deploy:
+      replicas: 2
